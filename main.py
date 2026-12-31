@@ -56,7 +56,11 @@ class Student:
         
         
     def delete(self):
-        
+        student_ID=input("Enter the name")
+        for student in students:
+            if student.student_ID==int(student_ID):
+                students.remove(student)
+        print("Student not found")
             
         
         
