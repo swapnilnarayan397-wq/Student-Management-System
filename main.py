@@ -1,0 +1,62 @@
+#making a student management system in which adding 4 options i.e adding student,searching,updating,and deleting
+students = []
+
+class Student:
+    def __init__(self,student_ID,name,age,marks):
+        self.student_ID=student_ID
+        self.name=name
+        self.age=age
+        self.age=age
+        self.marks=marks
+        
+    def display(self):
+        print(self.student_ID)
+        print(self.age)
+        print(self.name)
+        print(self.marks)
+        
+        
+        
+        
+        
+
+        
+    #adding student
+    
+    
+    
+    def add_student(self):
+        student_ID=int(input("Enter the id number of the student"))
+    
+        for student in students:
+            if student.student_ID==student_ID:
+                print("Invalid id")
+                return
+
+        name=input("Enter the name of the student")
+        age=int(input("Enter the age of the student"))
+        marks=[]
+
+        for i in range(3):
+            mark=float(input("Enter mark of subject1"))
+            marks.append(mark)
+
+        student=Student(student_ID,name,age,marks)
+        students.append(student)
+        
+        
+    
+    def searching(self):
+        student_ID=input("Enter student ID")
+        for student in students:
+            if student.student_ID == int(student_ID):
+                student.display()
+                return
+        print("Student not found")
+        
+        
+    def delete(self):
+        
+            
+        
+        
