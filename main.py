@@ -61,6 +61,20 @@ class Student:
             if student.student_ID==int(student_ID):
                 students.remove(student)
         print("Student not found")
+        
+        
+    def updating(self):
+        
+        student_ID=int(input("Enter the ID of student in which you want to do the change"))
+        for student in students:
+            if self.student_ID==student_ID:
+                student.name=input("Enter the new name of student")
+                student.age=int(input("Enter the new age of student"))
+                marks=[]
+                for i in range(3):
+                    mark=int(input("Enter new marks of student"))
+                    marks.append(mark)
+            
             
         
         
