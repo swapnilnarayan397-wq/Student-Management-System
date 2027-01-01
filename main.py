@@ -74,7 +74,10 @@ class Student:
                 for i in range(3):
                     mark=int(input("Enter new marks of student"))
                     marks.append(mark)
-            
+                print("Data updated successfully")
+                
+                return
+                
             
         
         
